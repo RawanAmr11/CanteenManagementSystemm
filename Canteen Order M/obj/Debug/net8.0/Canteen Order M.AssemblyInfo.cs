@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Canteen Order M")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d280a6a4cf50086629e8aa2c21b17980e60ffda7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Canteen Order M")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Canteen Order M")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
