@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\implementation\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\implementation\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\view model\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\view model\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\view model\\staffvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\view model\\staffvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\staff\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\staff\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\view model\\fooditemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\view model\\fooditemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\implementation\\fooditemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\implementation\\fooditemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\implementation\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\implementation\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\interfaces\\ifooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\interfaces\\ifooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\implementation\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\implementation\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\repos\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\repos\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|c:\\users\\rawan.amr\\documents\\web\\cinema web app\\canteen order m\\canteen order m\\migrations\\20260423091210_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3EEB7E-9BC0-4328-AB26-B58CC494ACA1}|Canteen Order M\\Canteen Order M.csproj|solutionrelative:canteen order m\\migrations\\20260423091210_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T12:36:19.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T12:35:53.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Canteen Order M\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAA5wCoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:26:47.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T12:23:29.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Staff\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\Staff\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Staff\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\Staff\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T12:16:17.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Staff\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\Staff\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\Staff\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\Staff\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T12:10:38.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "Canteen Order M\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwCAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:03:11.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order M\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order M\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T09:51:18.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Canteen Order M\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:48:20.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FoodItemRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\FoodItemRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Implementation\\FoodItemRepo.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\FoodItemRepo.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Implementation\\FoodItemRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:43:33.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\StaffRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Implementation\\StaffRepo.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\StaffRepo.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Implementation\\StaffRepo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:30:33.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IStaff.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IStaff.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Interfaces\\IStaff.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IStaff.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Interfaces\\IStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:27:35.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Implementation\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\OrderRepo.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Implementation\\OrderRepo.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA5wC4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:30:25.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IOrder.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Interfaces\\IOrder.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IOrder.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Interfaces\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:29:15.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IFoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IFoodItem.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Interfaces\\IFoodItem.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IFoodItem.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Interfaces\\IFoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:28:34.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderVM.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\OrderVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\View Model\\OrderVM.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\OrderVM.cs",
+              "RelativeToolTip": "Canteen Order M\\View Model\\OrderVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:24:53.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\Order.cs",
+              "RelativeToolTip": "Canteen Order M\\Models\\Order.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:08:42.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FoodItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\FoodItemVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\View Model\\FoodItemVM.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\FoodItemVM.cs",
+              "RelativeToolTip": "Canteen Order M\\View Model\\FoodItemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:23:28.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\FoodItem.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Models\\FoodItem.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\FoodItem.cs",
+              "RelativeToolTip": "Canteen Order M\\Models\\FoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:07:37.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaffVM.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\StaffVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\View Model\\StaffVM.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\View Model\\StaffVM.cs",
+              "RelativeToolTip": "Canteen Order M\\View Model\\StaffVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:21:52.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Models\\Staff.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\Staff.cs",
+              "RelativeToolTip": "Canteen Order M\\Models\\Staff.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:10:48.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\UserRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Implementation\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Implementation\\UserRepo.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Implementation\\UserRepo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:17:18.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IUser.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Repos\\Interfaces\\IUser.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Repos\\Interfaces\\IUser.cs",
+              "RelativeToolTip": "Canteen Order M\\Repos\\Interfaces\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:16:18.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260423091210_Init.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Migrations\\20260423091210_Init.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Migrations\\20260423091210_Init.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Migrations\\20260423091210_Init.cs",
+              "RelativeToolTip": "Canteen Order M\\Migrations\\20260423091210_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:12:10.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Program.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Program.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Program.cs",
+              "RelativeToolTip": "Canteen Order M\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:09:43.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\appsettings.json",
+              "RelativeDocumentMoniker": "Canteen Order M\\appsettings.json",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\appsettings.json",
+              "RelativeToolTip": "Canteen Order M\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-23T09:08:05.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Canteen Order M\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:19:58.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Canteen Order M\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\rawan.amr\\Documents\\Web\\Cinema web App\\Canteen Order M\\Canteen Order M\\Models\\User.cs",
+              "RelativeToolTip": "Canteen Order M\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:10:15.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
